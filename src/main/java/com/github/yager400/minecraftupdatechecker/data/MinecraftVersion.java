@@ -11,7 +11,9 @@ import java.util.Arrays;
 
 public enum MinecraftVersion {
 
-    LATEST      ("26.3"),
+    LATEST      ("26.4.1"),
+    V26_4_1     ("26.4.1"),
+    V26_4       ("26.4"),
     V26_3       ("26.3"),
     V26_2       ("26.2"),
     V26_1_2     ("26.1.2"),

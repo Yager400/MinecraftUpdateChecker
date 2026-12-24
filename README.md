@@ -1,5 +1,5 @@
 
-<a align="center">
+<div align="center">
     <h1>MinecraftUpdateChecker</h1>
     <a href="https://github.com/Yager400/MinecraftUpdateChecker/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Yager400/MinecraftUpdateChecker?style=for-the-badge&logo=github"></a>
     <a href="https://www.jitpack.io/#Yager400/MinecraftUpdateChecker"><img src="https://img.shields.io/jitpack/version/com.github.Yager400/MinecraftUpdateChecker?style=for-the-badge"></a>
